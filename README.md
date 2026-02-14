@@ -14,7 +14,7 @@ The objective of this project is to:
 - Support findings using data visualizations
 
 
-## 📊 Dataset Description
+## Dataset Description
 
 The dataset contains **500 employee records** with the following features:
 
@@ -32,27 +32,27 @@ The dataset contains **500 employee records** with the following features:
 | Attrition | Yes / No (Target Variable) |
 
 
-## 🔎 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 The following analyses were performed:
 
-### 1️⃣ Overall Attrition Rate
+### Overall Attrition Rate
 Bar chart showing total number of employees who stayed vs left.
 
-### 2️⃣ Attrition by Job Satisfaction
+### Attrition by Job Satisfaction
 Analysis showing higher attrition among employees with low satisfaction levels.
 
-### 3️⃣ Attrition by Overtime
+### Attrition by Overtime
 Employees working overtime show increased resignation probability.
 
-### 4️⃣ Attrition by Age Group
+### Attrition by Age Group
 Younger employees (20–30 age group) demonstrate higher turnover.
 
-### 5️⃣ Income Distribution by Attrition
+### Income Distribution by Attrition
 Box plot analysis showing lower income groups experience higher attrition.
 
 
-## 📈 Key Insights
+## Key Insights
 
 - ✅ Low job satisfaction strongly correlates with higher attrition.
 - ✅ Overtime significantly increases resignation risk.
@@ -74,9 +74,9 @@ Based on the analysis:
 - Review compensation strategy for lower income bands.
 - Recognize and reward high performers beyond salary hikes.
 
----
 
-## 🛠️ Technologies Used
+
+## Technologies Used
 
 - Python  
 - Pandas  
@@ -85,14 +85,13 @@ Based on the analysis:
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 1. Clone this repository
 2. Install required libraries
 3. Run the analysis file
 
 
-## 📌 Conclusion
-
+## Conclusion
 This project demonstrates how HR analytics can be leveraged to identify early warning signs of employee attrition.
 By combining satisfaction metrics, compensation data, and demographic analysis, organizations can proactively reduce turnover and improve workforce stability.
 
